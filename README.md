@@ -9,4 +9,4 @@
 [Система контроля версий](.certificates/stepik-certificate-another.png)
 
 ## Сайт
-[Ура, сайт](.https://vertfle.github.io/git-lab-chernov/)
+https://vertfle.github.io/git-lab-chernov
